@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Přihláška</title>
+</head>
+<body>
+        <h1>Přihláška do klubu</h1>
+            <a href="index.html">O klubu</a>
+    
+        <form action="https://formsubmit.co/dkotesovec@spskt.cz" method="POST" enctype="multipart/form-data">
+    
+            
+            <input type="hidden" name="_captcha" value="false">
+            <input type="hidden" name="_template" value="table">
+            <input type="hidden" name="_subject" value="Nová přihláška do klubu">
+            <input type="hidden" name="_next" value="https://google.com">
+    
+            <label>Přezdívka:
+                <input type="text" id="prezdivka" name="Přezdívka" required>
+            </label>
+    
+            <label>Číslo oblíbených dveří:
+                <input type="text" id="dvere" name="Oblíbené dveře" placeholder="např. UN533" required>
+            </label>
+    
+            <label>Oblíbený typ transformace:
+                <select id="transformace" name="Transformace" required>
+                    <option value="">Vyber...</option>
+                    <option>Symetrická</option>
+                    <option>Diagonální</option>
+                    <option>Náhodná</option>
+                </select>
+            </label>
+    
+            <label>Vztah ke kvadratickým formám (0–100):
+                <input type="range" id="vztah" name="Vztah ke kvadratickým formám" min="0" max="100" value="50">
+                <output id="relationValue">50</output>
+            </label>
+    
+            <label>Nálada:
+                <select id="nalada" name="Nálada" required>
+                    <option value="">Vyber...</option>
+                    <option>Pozitivně definitní</option>
+                    <option>Semidefinitní</option>
+                    <option>Indefinitní</option>
+                </select>
+            </label>
+    
+            <label>Výsledek testu z lineární algebry:
+                <input type="number" id="test" name="Výsledek testu" min="0" max="100" required>
+            </label>
+    
+            <label>Email:
+                <input type="email" id="email" name="Email" required>
+            </label>
+    
+            <label>Potvrzení emailu:
+                <input type="email" id="email2" name="Potvrzení emailu" required>
+            </label>
+    
+            <p id="emailWarning" class="warning" style="display:none;">
+                Emailové adresy se neshodují.
+            </p>
+    
+            <div class="buttons">
+                <button type="submit">Odeslat přihlášku</button>
+                <button type="reset">Reset</button>
+            </div>
+    
+        </form>
+</body>
+</html>
